@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  serverExternalPackages: ['node:sqlite'],
   turbopack: {
     rules: {
       "*.css": {
